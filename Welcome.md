@@ -1,6 +1,7 @@
 ---
 icon: 👋
 order: 1
+fullWidth: true
 ---
 This is your workspace, with a few sample pages. Change them, or move them to the Trash when you're done.
 
